@@ -1,0 +1,54 @@
+================================================================================
+SMART HOME NETWORK SCANNER
+================================================================================
+
+Your IP: 192.168.1.140
+Scanning: 192.168.1.0/24
+
+Phase 1: TCP + UDP Scan...
+Phase 2: Broadcast Discovery (Wiz)...
+Phase 3: MAC Address Resolution...
+
+================================================================================
+SCAN RESULTS
+================================================================================
+
+IP: 192.168.1.1
+  MAC: 54:37:bb:30:ca:d0
+  TYPE: ROUTER/WEB SERVER
+  TCP Ports: [80, 443]
+
+IP: 192.168.1.2
+  MAC: 04:cf:8c:b5:7f:01
+  TYPE: XIAOMI/miIO DEVICE
+  TCP Ports: []
+  UDP Protocols: ['xiaomi']
+    Xiaomi Device ID: 08020fd3
+
+IP: 192.168.1.9
+  MAC: 24:ce:33:c4:05:81
+  TYPE: CHROMECAST PROTOCOL
+  TCP Ports: [8009]
+
+IP: 192.168.1.16
+  MAC: 10:76:36:68:95:47
+  TYPE: GOOGLE CAST: XStream-Smart-Box-002
+  TCP Ports: [8008, 8009, 9000]
+
+IP: 192.168.1.49
+  MAC: 94:a6:7e:33:f0:4f
+  TYPE: ROUTER/WEB SERVER
+  TCP Ports: [80, 443]
+
+IP: 192.168.1.56
+  MAC: cc:40:85:5d:b8:64
+  TYPE: WIZ SMART BULB
+  TCP Ports: []
+  UDP Protocols: ['wiz', 'wiz_broadcast']
+    Wiz State: ON
+    Brightness: 100%
+    Wiz MAC: cc40855db864
+
+================================================================================
+TOTAL: 6 device(s) found
+================================================================================

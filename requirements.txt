@@ -1,0 +1,19 @@
+# Core dependencies (optional - scripts work with standard library)
+# Uncomment if you want advanced features
+
+# For Google Cast device control (optional)
+# pychromecast>=13.0.0
+
+# For enhanced network discovery (optional)
+# zeroconf>=0.120.0
+
+# For Xiaomi device control (requires device token)
+# python-miio>=0.5.12
+
+# For Tuya device control (requires local key)
+# tinytuya>=1.12.0
+
+# Development dependencies
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
